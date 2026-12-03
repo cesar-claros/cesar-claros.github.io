@@ -7,7 +7,7 @@ Personal academic website of César Claros, built with the [al-folio](https://gi
 | What                 | File(s)                                   |
 | -------------------- | ----------------------------------------- |
 | Site settings, name  | `_config.yml`                             |
-| Home page / bio      | `_pages/about.md`, `assets/img/prof_pic.jpg` |
+| Home page / bio      | `_pages/about.md`, `assets/img/prof_pic.png` |
 | Publications         | `_bibliography/papers.bib`                |
 | Projects             | `_projects/*.md`                          |
 | News                 | `_news/*.md`                              |
