@@ -4,6 +4,19 @@
 % Publications of Claudio César Claros Olivares.
 % Custom al-folio fields: abbr, selected, preview (in assets/img/publication_preview/), code, arxiv, html, video, pdf, abstract.
 
+@inproceedings{claros2026systematic,
+  abbr        = {NeurIPS},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {A Systematic Analysis of Out-of-Distribution Detection Under Representation and Training Paradigm Shifts},
+  author      = {Claros-Olivares, Claudio C. and Brockmeier, Austin J.},
+  booktitle   = {Advances in Neural Information Processing Systems (NeurIPS), Track on Evaluations and Datasets},
+  year        = {2026},
+  arxiv       = {2511.11934},
+  code        = {https://github.com/cesar-claros/ood_systematic},
+  abstract    = {We present a systematic benchmark of out-of-distribution (OOD) detection confidence scoring functions (CSFs) through a representation-centric lens. Our study spans CNN and ViT backbones, multiple training paradigms, four image-classification source datasets (CIFAR-10, CIFAR-100, SuperCIFAR-100, and TinyImageNet), and OOD datasets grouped into near, mid, and far regimes based on CLIP-derived semantic distances. To compare CSFs across these settings, we employ a rank-based pipeline of Friedman and Conover tests that identifies top cliques of statistically indistinguishable winners under threshold-free ranking metrics (AURC and AUGRC). The main empirical finding is that the family of CSFs that are competitive detectors correlates with characteristics of the learned representation. For both CNNs and ViTs, simple probabilistic scores dominate misclassification detection. On CNNs, margin-based scores are strongest in near-OOD regimes, while geometry-aware scores such as NNGuide, fDBD, and CTM become more competitive as shift severity increases. On fine-tuned ViTs, the top cliques are led mainly by reconstruction- and residual-based scores. To interpret these ranking shifts, we analyze the last-layer representation using Neural Collapse (NC) metrics. The resulting picture is consistent across architectures: prototype- and boundary-aware scores become stronger when the representation is more collapsed and better aligned with classifier weights, whereas weaker-collapse regimes favor gradient- and manifold-based scores. Building on these insights, we propose two contributions: a simple PCA-based projection-filtering procedure that improves detector performance, and an approach that uses only the NC measurements of a trained classifier to predict its competitive out-of-distribution detector shortlist, without OOD data for that classifier and without knowledge of the shift.},
+}
+
 @inproceedings{claros2026bounding,
   abbr        = {AISTATS-W},
   bibtex_show = {true},
@@ -14,19 +27,6 @@
   address     = {Tangier, Morocco},
   year        = {2026},
   html        = {https://openreview.net/forum?id=aZnAoyzssI},
-}
-
-@article{claros2025systematic,
-  abbr        = {arXiv},
-  bibtex_show = {true},
-  selected    = {true},
-  title       = {A Systematic Analysis of Out-of-Distribution Detection Under Representation and Training Paradigm Shifts},
-  author      = {Claros Olivares, Claudio César and Brockmeier, Austin J.},
-  journal     = {arXiv preprint arXiv:2511.11934},
-  year        = {2025},
-  arxiv       = {2511.11934},
-  code        = {https://github.com/cesar-claros/ood_systematic},
-  abstract    = {We present a systematic benchmark of out-of-distribution (OOD) detection CSFs through a representation-centric lens. Our study spans CNN and ViT backbones, multiple training paradigms, four image-classification source datasets (CIFAR-10, CIFAR-100, SuperCIFAR-100, and TinyImageNet), and OOD datasets grouped into near, mid, and far regimes using CLIP-derived semantic distances. To compare CSFs across these settings, we employ a multiple-comparison-controlled rank pipeline that identifies top cliques of statistically indistinguishable winners under threshold-free ranking metrics (AURC and AUGRC). The main empirical finding is that the competitive detector family depends more on the learned representation than on score design alone. For both CNNs and ViTs, simple probabilistic scores dominate misclassification detection. On CNNs, margin-based scores are strongest in near-OOD regimes, while geometry-aware scores such as NNGuide, fDBD, and CTM become more competitive as shift severity increases. On fine-tuned ViTs, the top cliques are led mainly by reconstruction- and residual-based scores. To interpret these ranking shifts, we analyze the last-layer representation using Neural Collapse (NC) metrics. The resulting picture is consistent across architectures: prototype- and boundary-aware scores become stronger when the representation is more collapsed and better aligned with classifier weights, whereas weaker-collapse regimes favor gradient- and manifold-based scores. Building on these insights, we propose two contributions: a simple PCA-based projection-filtering procedure that improves detector performance, and an approach that uses NC measurements computed from a trained classifier to predict its competitive out-of-distribution detector shortlist, without requiring any additional OOD data.},
 }
 
 @article{claros2025concussion,

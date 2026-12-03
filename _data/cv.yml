@@ -121,6 +121,14 @@ cv:
           - Developed a software application for EEG acquisition and spectral analysis via the fast Fourier transform.
 
     Publications:
+      - title: A Systematic Analysis of Out-of-Distribution Detection Under Representation and Training Paradigm Shifts
+        authors:
+          - Claudio C. Claros-Olivares
+          - Austin J. Brockmeier
+        date: "2026-12"
+        journal: Advances in Neural Information Processing Systems (NeurIPS 2026), Track on Evaluations and Datasets
+        url: https://arxiv.org/abs/2511.11934
+
       - title: Bounding Worst-Case Calibration Error in OOD Detection Under Distribution Shift
         authors:
           - Claudio C. Claros-Olivares
@@ -128,14 +136,6 @@ cv:
         date: "2026-05"
         journal: AISTATS 2026 Workshop on Calibration for Modern AI
         url: https://openreview.net/forum?id=aZnAoyzssI
-
-      - title: A Systematic Analysis of Out-of-Distribution Detection Under Representation and Training Paradigm Shifts
-        authors:
-          - Claudio César Claros Olivares
-          - Austin J. Brockmeier
-        date: "2025-11"
-        journal: arXiv preprint arXiv:2511.11934 (under review)
-        url: https://arxiv.org/abs/2511.11934
 
       - title: A Machine Learning Model for Post-Concussion Musculoskeletal Injury Risk in Collegiate Athletes
         authors:
